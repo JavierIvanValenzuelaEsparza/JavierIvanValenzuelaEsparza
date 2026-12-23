@@ -14,8 +14,8 @@
 
 <table width="100%">
 <tr>
-<td width="58%" valign="middle" align="center"><img src="./.github/assets/character-hud.svg" width="430" alt="Tymo · Solo Builder · Tijuana MX · black_cat.exe and espresso_cup · cold winter nights · stealth 9/10 · caffeine 10/10 · sleep 10/10 · perf hunt 9/10"/></td>
-<td width="42%" valign="middle" align="center"><img src="./.github/assets/black-cat-idle.gif" width="300" alt="Black cat beside a cup of coffee on a snowy night"/><br/><code>black_cat.exe</code> &nbsp;<sub>❄ idle companion</sub></td>
+<td width="485" valign="middle" align="center"><img src="./.github/assets/character-hud.svg" width="460" alt="Tymo · Solo Builder · Tijuana MX · black_cat.exe and espresso_cup · cold winter nights · stealth 9/10 · caffeine 10/10 · sleep 10/10 · perf hunt 9/10"/></td>
+<td width="359" valign="middle" align="center"><img src="./.github/assets/black-cat-idle.gif" width="325" alt="Black cat beside a cup of coffee on a snowy night"/><br/><code>black_cat.exe</code> &nbsp;<sub>❄ idle companion</sub></td>
 </tr>
 </table>
 
@@ -44,8 +44,8 @@ flowchart LR
 
 <table width="100%">
 <tr>
-<td width="50%" valign="middle" align="center"><strong>Daily slots</strong><br/><img src="https://skillicons.dev/icons?i=nodejs,ts,js,mongodb,react&theme=dark&perline=5" width="273" alt="Node.js, TypeScript, JavaScript, MongoDB, React"/><br/><img src="https://img.shields.io/badge/Moleculer-4C0519?style=flat-square&logo=moleculer&logoColor=FDA4AF" alt="Moleculer"/> <img src="https://img.shields.io/badge/Microservices-14080C?style=flat-square" alt="Microservices"/></td>
-<td width="50%" valign="middle" align="center"><strong>Side slots</strong><br/><img src="https://skillicons.dev/icons?i=nextjs,python,fastapi,postgres,redis,docker,bun,tailwind,go,kubernetes,aws&theme=dark&perline=6" width="300" alt="Next.js, Python, FastAPI, PostgreSQL, Redis, Docker, Bun, Tailwind, Go, Kubernetes, AWS"/></td>
+<td width="422" valign="middle" align="center"><strong>Daily slots</strong><br/><img src="https://skillicons.dev/icons?i=nodejs,ts,js,mongodb,react&theme=dark&perline=5" width="273" alt="Node.js, TypeScript, JavaScript, MongoDB, React"/><br/><img src="https://img.shields.io/badge/Moleculer-4C0519?style=flat-square&logo=moleculer&logoColor=FDA4AF" alt="Moleculer"/> <img src="https://img.shields.io/badge/Microservices-14080C?style=flat-square" alt="Microservices"/></td>
+<td width="422" valign="middle" align="center"><strong>Side slots</strong><br/><img src="https://skillicons.dev/icons?i=nextjs,python,fastapi,postgres,redis,docker,bun,tailwind,go,kubernetes,aws&theme=dark&perline=6" width="329" alt="Next.js, Python, FastAPI, PostgreSQL, Redis, Docker, Bun, Tailwind, Go, Kubernetes, AWS"/></td>
 </tr>
 </table>
 
@@ -53,16 +53,16 @@ flowchart LR
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><strong>☕ <a href="https://github.com/BrewHub-Dev">BrewHub</a></strong> &nbsp;<img src="https://img.shields.io/badge/FULLSTACK-4C0519?style=flat-square" alt="FULLSTACK"/><br/>Coffee shop ecosystem from scratch.<br/><sub>Fastify · Bun · React · Docker</sub></td>
-<td width="50%" valign="top"><strong>◈ Production Microservices</strong> &nbsp;<img src="https://img.shields.io/badge/PRIVATE-7F1D1D?style=flat-square" alt="PRIVATE"/><br/>Distributed services in production.<br/><sub>Moleculer · Node.js · MongoDB</sub></td>
+<td width="422" valign="top"><strong>☕ <a href="https://github.com/BrewHub-Dev">BrewHub</a></strong> &nbsp;<img src="https://img.shields.io/badge/FULLSTACK-4C0519?style=flat-square" alt="FULLSTACK"/><br/>Coffee shop ecosystem from scratch.<br/><sub>Fastify · Bun · React · Docker</sub></td>
+<td width="422" valign="top"><strong>◈ Production Microservices</strong> &nbsp;<img src="https://img.shields.io/badge/PRIVATE-7F1D1D?style=flat-square" alt="PRIVATE"/><br/>Distributed services in production.<br/><sub>Moleculer · Node.js · MongoDB</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>⌁ predictor-service</strong> &nbsp;<img src="https://img.shields.io/badge/ML-4C0519?style=flat-square" alt="ML"/><br/>Football ML predictions.<br/><sub>Dixon–Coles · Gradient Boosting · FastAPI</sub></td>
-<td width="50%" valign="top"><strong>✦ AI Job Hunter</strong> &nbsp;<img src="https://img.shields.io/badge/AUTOMATION-4C0519?style=flat-square" alt="AUTOMATION"/><br/>Automated job discovery &amp; evaluation.<br/><sub>FastAPI · Next.js</sub></td>
+<td width="422" valign="top"><strong>⌁ predictor-service</strong> &nbsp;<img src="https://img.shields.io/badge/ML-4C0519?style=flat-square" alt="ML"/><br/>Football ML predictions.<br/><sub>Dixon–Coles · Gradient Boosting · FastAPI</sub></td>
+<td width="422" valign="top"><strong>✦ AI Job Hunter</strong> &nbsp;<img src="https://img.shields.io/badge/AUTOMATION-4C0519?style=flat-square" alt="AUTOMATION"/><br/>Automated job discovery &amp; evaluation.<br/><sub>FastAPI · Next.js</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>☾ <a href="https://github.com/JavierIvanValenzuelaEsparza/dev.tymo">dev.tymo</a></strong> &nbsp;<img src="https://img.shields.io/badge/PERSONAL-7F1D1D?style=flat-square" alt="PERSONAL"/><br/>Personal portfolio.<br/><sub>Next.js · TypeScript · Tailwind</sub></td>
-<td width="50%" valign="top"><strong>▧ <a href="https://github.com/JavierIvanValenzuelaEsparza/client-insights">client-insights</a></strong> &nbsp;<img src="https://img.shields.io/badge/WEB-4C0519?style=flat-square" alt="WEB"/><br/>Client data &amp; insights.<br/><sub>Next.js · TypeScript</sub></td>
+<td width="422" valign="top"><strong>☾ <a href="https://github.com/JavierIvanValenzuelaEsparza/dev.tymo">dev.tymo</a></strong> &nbsp;<img src="https://img.shields.io/badge/PERSONAL-7F1D1D?style=flat-square" alt="PERSONAL"/><br/>Personal portfolio.<br/><sub>Next.js · TypeScript · Tailwind</sub></td>
+<td width="422" valign="top"><strong>▧ <a href="https://github.com/JavierIvanValenzuelaEsparza/client-insights">client-insights</a></strong> &nbsp;<img src="https://img.shields.io/badge/WEB-4C0519?style=flat-square" alt="WEB"/><br/>Client data &amp; insights.<br/><sub>Next.js · TypeScript</sub></td>
 </tr>
 </table>
 
