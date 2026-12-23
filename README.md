@@ -52,18 +52,24 @@ flowchart LR
 ### ⚔ ~/quests
 
 <table width="100%">
+<tbody>
 <tr>
 <td width="422" valign="top"><strong>☕ <a href="https://github.com/BrewHub-Dev">BrewHub</a></strong> &nbsp;<img src="https://img.shields.io/badge/FULLSTACK-4C0519?style=flat-square" alt="FULLSTACK"/><br/>Coffee shop ecosystem from scratch.<br/><sub>Fastify · Bun · React · Docker</sub></td>
 <td width="422" valign="top"><strong>◈ Production Microservices</strong> &nbsp;<img src="https://img.shields.io/badge/PRIVATE-7F1D1D?style=flat-square" alt="PRIVATE"/><br/>Distributed services in production.<br/><sub>Moleculer · Node.js · MongoDB</sub></td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td width="422" valign="top"><strong>⌁ predictor-service</strong> &nbsp;<img src="https://img.shields.io/badge/ML-4C0519?style=flat-square" alt="ML"/><br/>Football ML predictions.<br/><sub>Dixon–Coles · Gradient Boosting · FastAPI</sub></td>
 <td width="422" valign="top"><strong>✦ AI Job Hunter</strong> &nbsp;<img src="https://img.shields.io/badge/AUTOMATION-4C0519?style=flat-square" alt="AUTOMATION"/><br/>Automated job discovery &amp; evaluation.<br/><sub>FastAPI · Next.js</sub></td>
 </tr>
+</tbody>
+<tbody>
 <tr>
 <td width="422" valign="top"><strong>☾ <a href="https://github.com/JavierIvanValenzuelaEsparza/dev.tymo">dev.tymo</a></strong> &nbsp;<img src="https://img.shields.io/badge/PERSONAL-7F1D1D?style=flat-square" alt="PERSONAL"/><br/>Personal portfolio.<br/><sub>Next.js · TypeScript · Tailwind</sub></td>
 <td width="422" valign="top"><strong>▧ <a href="https://github.com/JavierIvanValenzuelaEsparza/client-insights">client-insights</a></strong> &nbsp;<img src="https://img.shields.io/badge/WEB-4C0519?style=flat-square" alt="WEB"/><br/>Client data &amp; insights.<br/><sub>Next.js · TypeScript</sub></td>
 </tr>
+</tbody>
 </table>
 
 ### ░ ~/logs
