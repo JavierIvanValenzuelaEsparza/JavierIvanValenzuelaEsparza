@@ -27,27 +27,18 @@
 ╰──────────────────────────────╯
 </pre>
 
-<img src="https://img.shields.io/badge/STEALTH-█████████░-4C0519?style=flat-square&labelColor=14080C"/>
+<img src="https://img.shields.io/badge/STEALTH-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-4C0519?style=flat-square&labelColor=14080C"/>
 <br/>
-<img src="https://img.shields.io/badge/CAFFEINE-██████████-7F1D1D?style=flat-square&labelColor=14080C"/>
+<img src="https://img.shields.io/badge/CAFFEINE-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-7F1D1D?style=flat-square&labelColor=14080C"/>
 <br/>
-<img src="https://img.shields.io/badge/SLEEP-██████████-4C0519?style=flat-square&labelColor=14080C"/>
+<img src="https://img.shields.io/badge/SLEEP-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-4C0519?style=flat-square&labelColor=14080C"/>
 <br/>
-<img src="https://img.shields.io/badge/PERF__HUNT-█████████░-7F1D1D?style=flat-square&labelColor=14080C"/>
+<img src="https://img.shields.io/badge/PERF__HUNT-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91-7F1D1D?style=flat-square&labelColor=14080C"/>
 
 </td>
 <td width="40%" align="center" valign="middle">
 
-<!--
-Add your animated pixel-art sprite at:
-.github/assets/black-cat-idle.gif
-
-Search itch.io for:
-"black cat pixel art idle animation"
-"cozy winter pixel art cat"
-
-Use a sprite with an appropriate license.
--->
+<!-- Original animated pixel-art companion: .github/assets/black-cat-idle.gif -->
 
 <img src="./.github/assets/black-cat-idle.gif" width="230" alt="Black cat companion"/>
 
@@ -61,8 +52,8 @@ Use a sprite with an appropriate license.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/☕_coffee-equipped-2A0610?style=flat-square&labelColor=090507"/>
-<img src="https://img.shields.io/badge/☾_sleep-maxed-4C0519?style=flat-square&labelColor=090507"/>
+<img src="https://img.shields.io/badge/%E2%98%95_coffee-equipped-2A0610?style=flat-square&labelColor=090507"/>
+<img src="https://img.shields.io/badge/%E2%98%BE_sleep-maxed-4C0519?style=flat-square&labelColor=090507"/>
 
 <br/><br/>
 
@@ -265,11 +256,3 @@ Client data turned into useful insights.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7F1D1D,40:4C0519,75:2A0610,100:090507&section=footer"/>
 
 </div>
-
-<!--
-SETUP
-- Add the licensed GIF to .github/assets/black-cat-idle.gif.
-- External SVG services and snake URLs have not been verified.
-- GitHub controls table styling and responsive rendering.
-- Private contribution statistics may require self-hosting.
--->
