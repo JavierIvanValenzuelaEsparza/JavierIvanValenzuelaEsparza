@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=195&color=0:090507,40:2A0610,75:4C0519,100:7F1D1D&text=Tymo&fontSize=88&fontColor=E2D4D8&stroke=FDA4AF&strokeWidth=0.7&animation=fadeIn&desc=solitude%20is%20a%20feature%2C%20not%20a%20bug.&descSize=13&descAlignY=79"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=195&color=0:090507,40:2A0610,75:4C0519,100:7F1D1D&text=Javier Esparza ~ Software Engineer&fontSize=88&fontColor=E2D4D8&stroke=FDA4AF&strokeWidth=0.7&animation=fadeIn&desc=solitude%20is%20a%20feature%2C%20not%20a%20bug.&descSize=13&descAlignY=79"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1500&color=FDA4AF&center=true&vCenter=true&width=460&height=35&lines=cold+nights+%26+black+cats;coffee+now%2C+sleep+later;hunting+bottlenecks+in+silence;less+code.+faster+systems." alt="Tymo's mood"/>
 
